@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 1 - Gulp</title>
+  <link rel="stylesheet" href="css/index.min.css">
+</head>
+<body>
+  @@include('app/components/header.html')
+  <div class="layout">
+    @@include('app/components/sidebar.html')
+    <main class="content">
+      <h2>Main content</h2>
+      <p>Збірка Gulp працює: HTML збирається з частин, SCSS компілюється й мініфікується, JS об'єднується.</p>
+      <img src="imgs/logo.svg" alt="logo" width="80" height="80">
+    </main>
+  </div>
+  <script src="js/index.min.js"></script>
+</body>
+</html>

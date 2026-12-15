@@ -1,0 +1,21 @@
+$primary: #c84bf0;
+
+body { margin: 0; font-family: Arial, sans-serif; }
+
+.header {
+  padding: 16px 24px;
+  background: $primary;
+  color: #fff;
+  h1 { margin: 0; }
+}
+
+.layout { display: flex; }
+
+.sidebar {
+  width: 200px;
+  padding: 16px;
+  background: #f2f2f2;
+  ul { margin: 0; padding-left: 18px; }
+}
+
+.content { flex: 1; padding: 16px 24px; }
